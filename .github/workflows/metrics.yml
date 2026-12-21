@@ -134,9 +134,21 @@ jobs:
             sleep 120
           done
 
+      - name: Check public starred topics
+        id: topics
+        if: *authorized
+        run: |
+          code=$(curl -sSL --retry 3 --max-time 30 -o /dev/null -w '%{http_code}' \
+            "https://github.com/stars/$GITHUB_REPOSITORY_OWNER/topics?direction=desc&page=1&sort=stars")
+          case "$code" in
+            200) echo 'available=true' >> "$GITHUB_OUTPUT" ;;
+            404) echo '::notice::No public topics page; keeping existing graphics' ;;
+            *) echo "::error::Topics page returned HTTP $code"; exit 1 ;;
+          esac
+
       - name: metrics_topics
         uses: *metrics
-        if: *authorized
+        if: &topics ${{ !cancelled() && steps.topics.outputs.available == 'true' }}
         with:
           filename: metrics_topics.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
@@ -150,7 +162,7 @@ jobs:
 
       - name: metrics_topics_icons
         uses: *metrics
-        if: *authorized
+        if: *topics
         with:
           filename: metrics_topics_icons.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
@@ -163,9 +175,22 @@ jobs:
           plugin_topics_mode: icons
           committer_message: "update ${filename} - [skip github action]"
 
+      - name: Check GitHub Sponsors listing
+        id: sponsors
+        if: *authorized
+        env:
+          GH_TOKEN: ${{ secrets.MY_GITHUB_TOKEN }}
+        run: |
+          listed=$(gh api graphql -f query='query { viewer { sponsorsListing { id } } }' \
+            --jq '.data.viewer.sponsorsListing != null')
+          echo "available=$listed" >> "$GITHUB_OUTPUT"
+          if [[ "$listed" == false ]]; then
+            echo '::notice::No GitHub Sponsors listing; keeping existing graphic'
+          fi
+
       - name: metrics_sponsors
         uses: *metrics
-        if: *authorized
+        if: ${{ !cancelled() && steps.sponsors.outputs.available == 'true' }}
         with:
           filename: metrics_sponsors.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
