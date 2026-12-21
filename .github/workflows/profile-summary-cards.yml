@@ -23,6 +23,36 @@ jobs:
           UTC_OFFSET: 9
           AUTO_PUSH: false
 
+      - name: validate cards
+        run: |
+          python3 - <<'PY'
+          import re
+          import subprocess
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          out = Path("profile-summary-card-output")
+          tracked = subprocess.check_output(["git", "ls-files", "-z", str(out)], text=True)
+          for name in tracked.rstrip("\0").split("\0"):
+              if not Path(name).stat().st_size:
+                  raise SystemExit(f"Empty file: {name}")
+          for path in out.glob("*/*.svg"):
+              root = ET.parse(path).getroot()
+              if root.tag != "{http://www.w3.org/2000/svg}svg":
+                  raise SystemExit(f"Invalid SVG: {path}")
+              if path.name == "0-profile-details.svg":
+                  text = " ".join(root.itertext())
+                  if not re.search(r"\b[1-9][\d.,]*[kKmM]? Contributions on GitHub", text):
+                      raise SystemExit(f"Missing contributions: {path}")
+                  if re.search(r"\S+@[\w.-]+\.\w+", text):
+                      raise SystemExit(f"Email address in {path}")
+              if path.name == "3-stats.svg":
+                  labels = root.findall(".//{*}text")
+                  row = next(t.get("y") for t in labels if t.text == "Total Commits:")
+                  if not any(t.get("y") == row and re.match(r"[1-9]", t.text or "") for t in labels):
+                      raise SystemExit(f"Missing commit count: {path}")
+          PY
+
       - name: push changes
         run: |
           git config --local user.email "action@github.com"

@@ -24,9 +24,24 @@ jobs:
             exit 1
           fi
 
+      - name: Check contribution calendar
+        id: contributions
+        if: &authorized ${{ !cancelled() && steps.auth.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ secrets.MY_GITHUB_TOKEN }}
+        run: |
+          total=$(gh api graphql \
+            -f query='query { viewer { contributionsCollection { contributionCalendar { totalContributions } } } }' \
+            --jq '.data.viewer.contributionsCollection.contributionCalendar.totalContributions')
+          if [[ ! "$total" =~ ^[1-9][0-9]*$ ]]; then
+            echo "::error::GitHub API returned '${total}' contributions; calendar graphics were not updated"
+            exit 1
+          fi
+          echo "GitHub API contributions: $total"
+
       - name: metrics_base
         uses: &metrics gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
-        if: &authorized ${{ !cancelled() && steps.auth.outcome == 'success' }}
+        if: &contributed ${{ !cancelled() && steps.contributions.outcome == 'success' }}
         with:
           filename: metrics_base.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
@@ -34,7 +49,7 @@ jobs:
           plugins_errors_fatal: yes
           template: classic
           base: header, activity, community, repositories, metadata
-          committer_message: "update ${filename} - [skip github action]"
+          output_action: none
 
       - name: metrics_languages
         uses: *metrics
@@ -55,7 +70,7 @@ jobs:
 
       - name: metrics_isocalendar
         uses: *metrics
-        if: *authorized
+        if: *contributed
         with:
           filename: metrics_isocalendar.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
@@ -65,7 +80,59 @@ jobs:
           base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          committer_message: "update ${filename} - [skip github action]"
+          output_action: none
+
+      - name: metrics_calendar
+        uses: *metrics
+        if: *contributed
+        with:
+          filename: metrics_calendar.svg
+          token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
+          template: classic
+          base: ""
+          plugin_calendar: yes
+          plugin_calendar_limit: 3
+          output_action: none
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: *contributed
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Publish checked contribution graphics
+        if: *contributed
+        run: |
+          python3 - <<'PY'
+          import re
+          import shutil
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          for kind in ("base", "isocalendar", "calendar"):
+              source = Path("/metrics_renders") / f"metrics_{kind}.svg"
+              svg = ET.parse(source)
+              text = " ".join(svg.getroot().itertext())
+              if kind == "isocalendar":
+                  active = re.search(r"Best streak [1-9]\d* days?", text)
+              else:
+                  active = len({day.get("fill") for day in svg.findall(".//*[@class='day']")}) > 1
+                  if kind == "base":
+                      active = active or re.search(r"\b[1-9][\d,]* (Pull requests|Issues) opened", text)
+              if not active:
+                  raise SystemExit(f"Missing contribution data in {source.name}")
+              shutil.copyfile(source, source.name)
+          PY
+          git add metrics_base.svg metrics_isocalendar.svg metrics_calendar.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="GitHub Action" -c user.email="action@github.com" commit -m "Update contribution graphics"
+          for attempt in {1..5}; do
+            if git push; then exit 0; fi
+            if (( attempt == 5 )); then exit 1; fi
+            echo "::warning::Push failed; retrying in 120 seconds"
+            sleep 120
+          done
 
       - name: metrics_topics
         uses: *metrics
@@ -94,20 +161,6 @@ jobs:
           plugin_topics: yes
           plugin_topics_limit: 15
           plugin_topics_mode: icons
-          committer_message: "update ${filename} - [skip github action]"
-
-      - name: metrics_calendar
-        uses: *metrics
-        if: *authorized
-        with:
-          filename: metrics_calendar.svg
-          token: ${{ secrets.MY_GITHUB_TOKEN }}
-          notice_releases: no
-          plugins_errors_fatal: yes
-          template: classic
-          base: ""
-          plugin_calendar: yes
-          plugin_calendar_limit: 3
           committer_message: "update ${filename} - [skip github action]"
 
       - name: metrics_sponsors
