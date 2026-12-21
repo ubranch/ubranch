@@ -5,27 +5,45 @@ on:
     - cron: "0 1 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     name: metrics
     steps:
+      - name: Check profile access
+        id: auth
+        env:
+          GH_TOKEN: ${{ secrets.MY_GITHUB_TOKEN }}
+        run: |
+          login=$(gh api user --jq .login)
+          if [[ "$login" != "$GITHUB_REPOSITORY_OWNER" ]]; then
+            echo "::error::MY_GITHUB_TOKEN must belong to the profile owner"
+            exit 1
+          fi
+
       - name: metrics_base
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
+        uses: &metrics gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9
+        if: &authorized ${{ !cancelled() && steps.auth.outcome == 'success' }}
         with:
           filename: metrics_base.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
           template: classic
           base: header, activity, community, repositories, metadata
           committer_message: "update ${filename} - [skip github action]"
 
       - name: metrics_languages
-        uses: stalomeow/metrics@projects-v2
-        continue-on-error: true
+        uses: *metrics
+        if: *authorized
         with:
           filename: metrics_languages.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
           template: classic
           base: ""
           plugin_languages: yes
@@ -36,11 +54,13 @@ jobs:
           committer_message: "update ${filename} - [skip github action]"
 
       - name: metrics_isocalendar
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
+        uses: *metrics
+        if: *authorized
         with:
           filename: metrics_isocalendar.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
           template: classic
           base: ""
           plugin_isocalendar: yes
@@ -48,11 +68,13 @@ jobs:
           committer_message: "update ${filename} - [skip github action]"
 
       - name: metrics_topics
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
+        uses: *metrics
+        if: *authorized
         with:
           filename: metrics_topics.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
           template: classic
           base: ""
           plugin_topics: yes
@@ -60,11 +82,13 @@ jobs:
           committer_message: "update ${filename} - [skip github action]"
 
       - name: metrics_topics_icons
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
+        uses: *metrics
+        if: *authorized
         with:
           filename: metrics_topics_icons.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
           template: classic
           base: ""
           plugin_topics: yes
@@ -73,11 +97,13 @@ jobs:
           committer_message: "update ${filename} - [skip github action]"
 
       - name: metrics_calendar
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
+        uses: *metrics
+        if: *authorized
         with:
           filename: metrics_calendar.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
           template: classic
           base: ""
           plugin_calendar: yes
@@ -85,11 +111,13 @@ jobs:
           committer_message: "update ${filename} - [skip github action]"
 
       - name: metrics_sponsors
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
+        uses: *metrics
+        if: *authorized
         with:
           filename: metrics_sponsors.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
+          notice_releases: no
+          plugins_errors_fatal: yes
           template: classic
           base: ""
           plugin_sponsors: yes
