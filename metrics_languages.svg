@@ -30,14 +30,14 @@
             </mask>
             <rect mask="url(#languages-bar-most)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
             <g class="languages-progress">
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="0.00" y="0" width="146.30" height="8" fill="#3572A5" data-language="Python"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="146.30" y="0" width="110.36" height="8" fill="#f34b7d" data-language="C++"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="256.66" y="0" width="95.58" height="8" fill="#dea584" data-language="Rust"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="352.24" y="0" width="16.83" height="8" fill="#00ADD8" data-language="Go"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="369.07" y="0" width="15.97" height="8" fill="#89e051" data-language="Shell"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="385.04" y="0" width="15.72" height="8" fill="#3D6117" data-language="TeX"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="400.76" y="0" width="11.52" height="8" fill="#DA5B0B" data-language="Jupyter Notebook"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="412.28" y="0" width="11.26" height="8" fill="#e34c26" data-language="HTML"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="0.00" y="0" width="146.25" height="8" fill="#3572A5" data-language="Python"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="146.25" y="0" width="110.32" height="8" fill="#f34b7d" data-language="C++"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="256.57" y="0" width="95.55" height="8" fill="#dea584" data-language="Rust"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="352.12" y="0" width="16.82" height="8" fill="#00ADD8" data-language="Go"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="368.94" y="0" width="15.97" height="8" fill="#89e051" data-language="Shell"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="384.91" y="0" width="15.71" height="8" fill="#3D6117" data-language="TeX"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="400.62" y="0" width="11.52" height="8" fill="#DA5B0B" data-language="Jupyter Notebook"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="412.14" y="0" width="11.29" height="8" fill="#e34c26" data-language="HTML"/>
             </g>
           </svg>
         </g>
@@ -142,14 +142,14 @@
             HTML
           </text>
           <text x="472" y="150" font-size="11" fill="#666666" text-anchor="end">
-            2.3 MB  2.4%
+            2.4 MB  2.5%
           </text>
         </g>
         <text x="240" y="176" font-size="14" fill="#0366d6" text-anchor="middle">
           Recently used languages
         </text>
         <text x="240" y="193" font-size="11" fill="#666666" text-anchor="middle">
-          estimation from 58.7 kB of code in 1877 edited files across 120 commits over last 6 days
+          estimation from 62.9 kB of code in 1934 edited files across 125 commits over last 7 days
         </text>
         <g transform="translate(10,207)">
           <svg class="bar" width="460" height="8" role="img" aria-label="Recently used languages distribution">
@@ -161,14 +161,14 @@
             </mask>
             <rect mask="url(#languages-bar-recent)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
             <g class="languages-recent">
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="0.00" y="0" width="309.52" height="8" fill="#00ADD8" data-language="Go"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="309.52" y="0" width="80.48" height="8" fill="#fcb32c" data-language="MDX"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="390.00" y="0" width="27.63" height="8" fill="#000080" data-language="Lua"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="417.62" y="0" width="16.79" height="8" fill="#3572A5" data-language="Python"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="434.41" y="0" width="12.88" height="8" fill="#89e051" data-language="Shell"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="447.29" y="0" width="7.40" height="8" fill="#f1e05a" data-language="JavaScript"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="454.69" y="0" width="2.68" height="8" fill="#e34c26" data-language="HTML"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="457.37" y="0" width="1.01" height="8" fill="#663399" data-language="CSS"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="0.00" y="0" width="306.65" height="8" fill="#00ADD8" data-language="Go"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="306.65" y="0" width="79.90" height="8" fill="#fcb32c" data-language="MDX"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="386.55" y="0" width="24.77" height="8" fill="#3572A5" data-language="Python"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="411.32" y="0" width="20.31" height="8" fill="#000080" data-language="Lua"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="431.63" y="0" width="12.76" height="8" fill="#89e051" data-language="Shell"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="444.39" y="0" width="9.30" height="8" fill="#f1e05a" data-language="JavaScript"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="453.69" y="0" width="2.66" height="8" fill="#e34c26" data-language="HTML"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="456.35" y="0" width="2.05" height="8" fill="#663399" data-language="CSS"/>
             </g>
           </svg>
         </g>
@@ -182,20 +182,20 @@
             Go
           </text>
           <text x="232" y="236" font-size="11" fill="#666666" text-anchor="end">
-            10.8 kB  67.3%
+            10.8 kB  66.7%
           </text>
         </g>
-        <g class="language details" data-language="Lua">
+        <g class="language details" data-language="Python">
           <g transform="translate(8,245)">
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-              <path fill="#000080" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+              <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
             </svg>
           </g>
           <text x="32" y="257" font-size="14" fill="#777777">
-            Lua
+            Python
           </text>
           <text x="232" y="256" font-size="11" fill="#666666" text-anchor="end">
-            989 B  6.0%
+            895 B  5.4%
           </text>
         </g>
         <g class="language details" data-language="Shell">
@@ -234,20 +234,20 @@
             MDX
           </text>
           <text x="472" y="236" font-size="11" fill="#666666" text-anchor="end">
-            2.8 kB  17.5%
+            2.8 kB  17.4%
           </text>
         </g>
-        <g class="language details" data-language="Python">
+        <g class="language details" data-language="Lua">
           <g transform="translate(248,245)">
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-              <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+              <path fill="#000080" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
             </svg>
           </g>
           <text x="272" y="257" font-size="14" fill="#777777">
-            Python
+            Lua
           </text>
           <text x="472" y="256" font-size="11" fill="#666666" text-anchor="end">
-            601 B  3.6%
+            734 B  4.4%
           </text>
         </g>
         <g class="language details" data-language="JavaScript">
@@ -260,7 +260,7 @@
             JavaScript
           </text>
           <text x="472" y="276" font-size="11" fill="#666666" text-anchor="end">
-            265 B  1.6%
+            336 B  2.0%
           </text>
         </g>
         <g class="language details" data-language="CSS">
@@ -273,7 +273,7 @@
             CSS
           </text>
           <text x="472" y="296" font-size="11" fill="#666666" text-anchor="end">
-            36 B  0.2%
+            74 B  0.4%
           </text>
         </g>
       </svg>
