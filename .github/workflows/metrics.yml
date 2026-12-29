@@ -68,20 +68,12 @@ jobs:
           template: classic
           plugin_releases: yes
 
-      - name: metrics_notable
+      - name: metrics_notable_traffic
         uses: mjun0812/github-metrics@v6
         continue-on-error: true
         with:
-          filename: metrics_notable.svg
+          filename: metrics_notable_traffic.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
           template: classic
           plugin_notable: yes
-
-      - name: metrics_traffic
-        uses: mjun0812/github-metrics@v6
-        continue-on-error: true
-        with:
-          filename: metrics_traffic.svg
-          token: ${{ secrets.MY_GITHUB_TOKEN }}
-          template: classic
           plugin_traffic: yes
