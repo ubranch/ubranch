@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="310" viewBox="0 0 480 310" class="">
+  <defs>
+    <style/>
+  </defs>
+  <style>
+    svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}.repo-badges .badge.language::before{content:&#34;&#34;;display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%;background-color:var(--lang-color,#959da5)}@keyframes animation-gauge{from{stroke-dasharray:0 329}}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}#metrics-end{width:100%}
+  </style>
+  <style/>
+  <g transform="translate(0,0)" class="plugin-releases" data-plugin="releases">
+    <g data-section="releases">
+      <svg width="100%" height="310" viewBox="0 0 480 310">
+        <g transform="translate(13,9)" fill="#959da5">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z"/>
+            <path d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.749.749 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06l1.97 1.969Z"/>
+          </svg>
+        </g>
+        <text x="37" y="22" font-size="16" fill="#0366d6">
+          Release downloads
+        </text>
+        <rect x="5" y="30" width="114" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <text x="15" y="45" font-size="12" fill="#0366D6">
+          16.8m downloads
+        </text>
+        <rect x="124" y="30" width="89" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <text x="134" y="45" font-size="12" fill="#0366D6">
+          261 releases
+        </text>
+        <rect x="218" y="30" width="99" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <text x="228" y="45" font-size="12" fill="#0366D6">
+          14 repositories
+        </text>
+        <text x="120" y="74" font-size="14" fill="#0366d6" text-anchor="middle">
+          Total downloads
+        </text>
+        <text x="360" y="74" font-size="14" fill="#0366d6" text-anchor="middle">
+          Downloads by release month
+        </text>
+        <g data-block="chart-bars">
+          <text x="17" y="142" font-size="6" fill="#666666" text-anchor="middle">
+            12.5m
+          </text>
+          <rect x="14" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="17" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            1
+          </text>
+          <text x="17" y="168" font-size="10" fill="#666666" text-anchor="middle">
+            2026
+          </text>
+          <rect x="33" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="36" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            2
+          </text>
+          <text x="55" y="113" font-size="6" fill="#666666" text-anchor="middle">
+            15.2m
+          </text>
+          <rect x="51" y="115" width="7" height="31" rx="3" ry="3" fill="#30a14e"/>
+          <text x="55" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            3
+          </text>
+          <rect x="70" y="112" width="7" height="34" rx="3" ry="3" fill="#30a14e"/>
+          <text x="73" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            4
+          </text>
+          <text x="92" y="104" font-size="6" fill="#666666" text-anchor="middle">
+            15.9m
+          </text>
+          <rect x="89" y="106" width="7" height="40" rx="3" ry="3" fill="#216e39"/>
+          <text x="92" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            5
+          </text>
+          <rect x="107" y="106" width="7" height="40" rx="3" ry="3" fill="#216e39"/>
+          <text x="111" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            6
+          </text>
+          <text x="129" y="97" font-size="6" fill="#666666" text-anchor="middle">
+            16.6m
+          </text>
+          <rect x="126" y="99" width="7" height="47" rx="3" ry="3" fill="#216e39"/>
+          <text x="129" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            7
+          </text>
+          <rect x="145" y="99" width="7" height="47" rx="3" ry="3" fill="#216e39"/>
+          <text x="148" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            8
+          </text>
+          <text x="167" y="95" font-size="6" fill="#666666" text-anchor="middle">
+            16.8m
+          </text>
+          <rect x="163" y="97" width="7" height="49" rx="3" ry="3" fill="#216e39"/>
+          <text x="167" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            9
+          </text>
+          <rect x="182" y="97" width="7" height="49" rx="3" ry="3" fill="#216e39"/>
+          <text x="185" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            10
+          </text>
+          <text x="204" y="94" font-size="6" fill="#666666" text-anchor="middle">
+            16.8m
+          </text>
+          <rect x="201" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
+          <text x="204" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            11
+          </text>
+          <rect x="219" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
+          <text x="223" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            12
+          </text>
+        </g>
+        <g data-block="chart-bars">
+          <text x="257" y="94" font-size="6" fill="#666666" text-anchor="middle">
+            5.1m
+          </text>
+          <rect x="254" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
+          <text x="257" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            1
+          </text>
+          <text x="257" y="168" font-size="10" fill="#666666" text-anchor="middle">
+            2026
+          </text>
+          <rect x="273" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="276" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            2
+          </text>
+          <text x="295" y="117" font-size="6" fill="#666666" text-anchor="middle">
+            2.6m
+          </text>
+          <rect x="291" y="119" width="7" height="27" rx="3" ry="3" fill="#30a14e"/>
+          <text x="295" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            3
+          </text>
+          <text x="313" y="139" font-size="6" fill="#666666" text-anchor="middle">
+            218.1k
+          </text>
+          <rect x="310" y="141" width="7" height="5" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="313" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            4
+          </text>
+          <rect x="329" y="139" width="7" height="7" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="332" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            5
+          </text>
+          <text x="351" y="141" font-size="6" fill="#666666" text-anchor="middle">
+            3.3k
+          </text>
+          <rect x="347" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="351" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            6
+          </text>
+          <text x="369" y="135" font-size="6" fill="#666666" text-anchor="middle">
+            665.2k
+          </text>
+          <rect x="366" y="137" width="7" height="9" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="369" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            7
+          </text>
+          <text x="388" y="141" font-size="6" fill="#666666" text-anchor="middle">
+            26
+          </text>
+          <rect x="385" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="388" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            8
+          </text>
+          <text x="407" y="140" font-size="6" fill="#666666" text-anchor="middle">
+            209.6k
+          </text>
+          <rect x="403" y="142" width="7" height="4" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="407" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            9
+          </text>
+          <text x="425" y="141" font-size="6" fill="#666666" text-anchor="middle">
+            239
+          </text>
+          <rect x="422" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="425" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            10
+          </text>
+          <text x="444" y="141" font-size="6" fill="#666666" text-anchor="middle">
+            59.9k
+          </text>
+          <rect x="441" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="444" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            11
+          </text>
+          <text x="463" y="141" font-size="6" fill="#666666" text-anchor="middle">
+            2k
+          </text>
+          <rect x="459" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="463" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            12
+          </text>
+        </g>
+        <text x="10" y="186" font-size="12" fill="#959da5">
+          Repository
+        </text>
+        <text x="245" y="186" font-size="12" fill="#959da5" text-anchor="middle">
+          Releases
+        </text>
+        <text x="325" y="186" font-size="12" fill="#959da5" text-anchor="middle">
+          Downloads
+        </text>
+        <text x="420" y="186" font-size="12" fill="#959da5" text-anchor="middle">
+          Latest release
+        </text>
+        <text x="5" y="204" font-size="14" fill="#777777">
+          mjun0812/flash-attentio…
+        </text>
+        <text x="245" y="204" font-size="14" fill="#777777" text-anchor="middle">
+          102
+        </text>
+        <text x="325" y="204" font-size="14" fill="#777777" text-anchor="middle">
+          16.8m
+        </text>
+        <text x="420" y="204" font-size="14" fill="#777777" text-anchor="middle">
+          v1.9.0
+        </text>
+        <text x="5" y="224" font-size="14" fill="#777777">
+          mjun0812/RobotoMonoJP
+        </text>
+        <text x="245" y="224" font-size="14" fill="#777777" text-anchor="middle">
+          17
+        </text>
+        <text x="325" y="224" font-size="14" fill="#777777" text-anchor="middle">
+          12.4k
+        </text>
+        <text x="420" y="224" font-size="14" fill="#777777" text-anchor="middle">
+          v7.2.0
+        </text>
+        <text x="5" y="244" font-size="14" fill="#777777">
+          mjun0812/jafix
+        </text>
+        <text x="245" y="244" font-size="14" fill="#777777" text-anchor="middle">
+          12
+        </text>
+        <text x="325" y="244" font-size="14" fill="#777777" text-anchor="middle">
+          1.6k
+        </text>
+        <text x="420" y="244" font-size="14" fill="#777777" text-anchor="middle">
+          v0.2.0
+        </text>
+        <text x="5" y="264" font-size="14" fill="#777777">
+          mjun0812/yobirin
+        </text>
+        <text x="245" y="264" font-size="14" fill="#777777" text-anchor="middle">
+          10
+        </text>
+        <text x="325" y="264" font-size="14" fill="#777777" text-anchor="middle">
+          956
+        </text>
+        <text x="420" y="264" font-size="14" fill="#777777" text-anchor="middle">
+          v1.3.0
+        </text>
+        <text x="5" y="284" font-size="14" fill="#777777">
+          mjun0812/torch_cpp
+        </text>
+        <text x="245" y="284" font-size="14" fill="#777777" text-anchor="middle">
+          19
+        </text>
+        <text x="325" y="284" font-size="14" fill="#777777" text-anchor="middle">
+          849
+        </text>
+        <text x="420" y="284" font-size="14" fill="#777777" text-anchor="middle">
+          v1.1.17
+        </text>
+        <text x="5" y="304" font-size="14" fill="#777777">
+          mjun0812/github-metrics
+        </text>
+        <text x="245" y="304" font-size="14" fill="#777777" text-anchor="middle">
+          43
+        </text>
+        <text x="325" y="304" font-size="14" fill="#777777" text-anchor="middle">
+          834
+        </text>
+        <text x="420" y="304" font-size="14" fill="#777777" text-anchor="middle">
+          v6.3.0
+        </text>
+      </svg>
+    </g>
+  </g>
+</svg>

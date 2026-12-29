@@ -11,12 +11,14 @@ jobs:
     name: metrics
     steps:
       - name: metrics_base
-        uses: mjun0812/github-metrics@v5
+        uses: mjun0812/github-metrics@v6
         continue-on-error: true
         with:
           filename: metrics_base.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
           template: classic
+          config_timezone: Asia/Tokyo
+          config_locale_datetime: ja
           # v3.0 で `base: <csv>` は廃止。`chrome_<section>: yes` を個別に指定する。
           chrome_header: yes
           chrome_activity: yes
@@ -25,7 +27,7 @@ jobs:
           chrome_metadata: yes
 
       - name: metrics_languages
-        uses: mjun0812/github-metrics@v5
+        uses: mjun0812/github-metrics@v6
         continue-on-error: true
         with:
           filename: metrics_languages.svg
@@ -34,11 +36,11 @@ jobs:
           plugin_languages: yes
           plugin_languages_sections: most-used, recently-used
           plugin_languages_details: bytes-size, percentage, lines
-          plugin_languages_recent_load: 500
+          plugin_languages_recent_load: 300
           plugin_languages_recent_days: 30
 
       - name: metrics_isocalendar
-        uses: mjun0812/github-metrics@v5
+        uses: mjun0812/github-metrics@v6
         continue-on-error: true
         with:
           filename: metrics_isocalendar.svg
@@ -47,29 +49,8 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-      - name: metrics_topics
-        uses: mjun0812/github-metrics@v5
-        continue-on-error: true
-        with:
-          filename: metrics_topics.svg
-          token: ${{ secrets.MY_GITHUB_TOKEN }}
-          template: classic
-          plugin_topics: yes
-          plugin_topics_limit: 15
-
-      - name: metrics_topics_icons
-        uses: mjun0812/github-metrics@v5
-        continue-on-error: true
-        with:
-          filename: metrics_topics_icons.svg
-          token: ${{ secrets.MY_GITHUB_TOKEN }}
-          template: classic
-          plugin_topics: yes
-          plugin_topics_limit: 15
-          plugin_topics_mode: icons
-
       - name: metrics_calendar
-        uses: mjun0812/github-metrics@v5
+        uses: mjun0812/github-metrics@v6
         continue-on-error: true
         with:
           filename: metrics_calendar.svg
@@ -78,13 +59,29 @@ jobs:
           plugin_calendar: yes
           plugin_calendar_limit: 3
 
-      - name: metrics_sponsors
-        uses: mjun0812/github-metrics@v5
+      - name: metrics_releases
+        uses: mjun0812/github-metrics@v6
         continue-on-error: true
         with:
-          filename: metrics_sponsors.svg
+          filename: metrics_releases.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
           template: classic
-          plugin_sponsors: yes
-          plugin_sponsors_sections: goal, about, list
-          plugin_sponsors_past: yes
+          plugin_releases: yes
+
+      - name: metrics_notable
+        uses: mjun0812/github-metrics@v6
+        continue-on-error: true
+        with:
+          filename: metrics_notable.svg
+          token: ${{ secrets.MY_GITHUB_TOKEN }}
+          template: classic
+          plugin_notable: yes
+
+      - name: metrics_traffic
+        uses: mjun0812/github-metrics@v6
+        continue-on-error: true
+        with:
+          filename: metrics_traffic.svg
+          token: ${{ secrets.MY_GITHUB_TOKEN }}
+          template: classic
+          plugin_traffic: yes
