@@ -24,7 +24,7 @@
         </text>
         <rect x="124" y="30" width="89" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
         <text x="134" y="45" font-size="12" fill="#0366D6">
-          266 releases
+          271 releases
         </text>
         <rect x="218" y="30" width="99" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
         <text x="228" y="45" font-size="12" fill="#0366D6">
@@ -42,155 +42,161 @@
           </text>
           <rect x="14" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
           <text x="17" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            1
+            2
           </text>
           <text x="17" y="168" font-size="10" fill="#666666" text-anchor="middle">
             2026
           </text>
-          <rect x="33" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="36" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            2
-          </text>
-          <text x="55" y="113" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="36" y="113" font-size="6" fill="#666666" text-anchor="middle">
             15.2m
           </text>
-          <rect x="51" y="115" width="7" height="31" rx="3" ry="3" fill="#30a14e"/>
-          <text x="55" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="33" y="115" width="7" height="31" rx="3" ry="3" fill="#30a14e"/>
+          <text x="36" y="158" font-size="10" fill="#666666" text-anchor="middle">
             3
           </text>
-          <rect x="70" y="112" width="7" height="34" rx="3" ry="3" fill="#30a14e"/>
-          <text x="73" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="51" y="112" width="7" height="34" rx="3" ry="3" fill="#30a14e"/>
+          <text x="55" y="158" font-size="10" fill="#666666" text-anchor="middle">
             4
           </text>
+          <text x="73" y="105" font-size="6" fill="#666666" text-anchor="middle">
+            16m
+          </text>
+          <rect x="70" y="107" width="7" height="39" rx="3" ry="3" fill="#216e39"/>
+          <text x="73" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            5
+          </text>
           <text x="92" y="105" font-size="6" fill="#666666" text-anchor="middle">
-            15.9m
+            16m
           </text>
           <rect x="89" y="107" width="7" height="39" rx="3" ry="3" fill="#216e39"/>
           <text x="92" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            5
-          </text>
-          <rect x="107" y="107" width="7" height="39" rx="3" ry="3" fill="#216e39"/>
-          <text x="111" y="158" font-size="10" fill="#666666" text-anchor="middle">
             6
           </text>
-          <text x="129" y="97" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="111" y="97" font-size="6" fill="#666666" text-anchor="middle">
             16.6m
+          </text>
+          <rect x="107" y="99" width="7" height="47" rx="3" ry="3" fill="#216e39"/>
+          <text x="111" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            7
           </text>
           <rect x="126" y="99" width="7" height="47" rx="3" ry="3" fill="#216e39"/>
           <text x="129" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            7
-          </text>
-          <rect x="145" y="99" width="7" height="47" rx="3" ry="3" fill="#216e39"/>
-          <text x="148" y="158" font-size="10" fill="#666666" text-anchor="middle">
             8
           </text>
-          <text x="167" y="95" font-size="6" fill="#666666" text-anchor="middle">
-            16.8m
+          <text x="148" y="95" font-size="6" fill="#666666" text-anchor="middle">
+            16.9m
+          </text>
+          <rect x="145" y="97" width="7" height="49" rx="3" ry="3" fill="#216e39"/>
+          <text x="148" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            9
           </text>
           <rect x="163" y="97" width="7" height="49" rx="3" ry="3" fill="#216e39"/>
           <text x="167" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            9
-          </text>
-          <rect x="182" y="97" width="7" height="49" rx="3" ry="3" fill="#216e39"/>
-          <text x="185" y="158" font-size="10" fill="#666666" text-anchor="middle">
             10
           </text>
-          <text x="204" y="94" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="185" y="94" font-size="6" fill="#666666" text-anchor="middle">
             16.9m
+          </text>
+          <rect x="182" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
+          <text x="185" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            11
           </text>
           <rect x="201" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
           <text x="204" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            11
+            12
+          </text>
+          <text x="223" y="94" font-size="6" fill="#666666" text-anchor="middle">
+            16.9m
           </text>
           <rect x="219" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
           <text x="223" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            12
+            1
+          </text>
+          <text x="223" y="168" font-size="10" fill="#666666" text-anchor="middle">
+            2027
           </text>
         </g>
         <g data-block="chart-bars">
-          <text x="257" y="94" font-size="6" fill="#666666" text-anchor="middle">
-            5.1m
-          </text>
-          <rect x="254" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
+          <rect x="254" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
           <text x="257" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            1
+            2
           </text>
           <text x="257" y="168" font-size="10" fill="#666666" text-anchor="middle">
             2026
           </text>
-          <rect x="273" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="276" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            2
-          </text>
-          <text x="295" y="117" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="276" y="94" font-size="6" fill="#666666" text-anchor="middle">
             2.6m
           </text>
-          <rect x="291" y="119" width="7" height="27" rx="3" ry="3" fill="#30a14e"/>
-          <text x="295" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="273" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
+          <text x="276" y="158" font-size="10" fill="#666666" text-anchor="middle">
             3
           </text>
-          <text x="313" y="139" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="295" y="138" font-size="6" fill="#666666" text-anchor="middle">
             218.1k
           </text>
-          <rect x="310" y="141" width="7" height="5" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="313" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="291" y="140" width="7" height="6" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="295" y="158" font-size="10" fill="#666666" text-anchor="middle">
             4
           </text>
-          <text x="332" y="137" font-size="6" fill="#666666" text-anchor="middle">
-            518k
-          </text>
-          <rect x="329" y="139" width="7" height="7" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="332" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="310" y="134" width="7" height="12" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="313" y="158" font-size="10" fill="#666666" text-anchor="middle">
             5
           </text>
-          <text x="351" y="141" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="332" y="141" font-size="6" fill="#666666" text-anchor="middle">
             3.3k
           </text>
-          <rect x="347" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="351" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="329" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="332" y="158" font-size="10" fill="#666666" text-anchor="middle">
             6
           </text>
-          <text x="369" y="135" font-size="6" fill="#666666" text-anchor="middle">
-            670.2k
+          <text x="351" y="129" font-size="6" fill="#666666" text-anchor="middle">
+            672.3k
           </text>
-          <rect x="366" y="137" width="7" height="9" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="369" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="347" y="131" width="7" height="15" rx="3" ry="3" fill="#40c463"/>
+          <text x="351" y="158" font-size="10" fill="#666666" text-anchor="middle">
             7
           </text>
-          <text x="388" y="141" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="369" y="141" font-size="6" fill="#666666" text-anchor="middle">
             26
           </text>
-          <rect x="385" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="388" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="366" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="369" y="158" font-size="10" fill="#666666" text-anchor="middle">
             8
           </text>
-          <text x="407" y="139" font-size="6" fill="#666666" text-anchor="middle">
-            216.8k
+          <text x="388" y="138" font-size="6" fill="#666666" text-anchor="middle">
+            220.2k
           </text>
-          <rect x="403" y="141" width="7" height="5" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="407" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="385" y="140" width="7" height="6" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="388" y="158" font-size="10" fill="#666666" text-anchor="middle">
             9
           </text>
-          <text x="425" y="141" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="407" y="141" font-size="6" fill="#666666" text-anchor="middle">
             242
           </text>
-          <rect x="422" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="425" y="158" font-size="10" fill="#666666" text-anchor="middle">
+          <rect x="403" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="407" y="158" font-size="10" fill="#666666" text-anchor="middle">
             10
           </text>
+          <text x="425" y="140" font-size="6" fill="#666666" text-anchor="middle">
+            64.4k
+          </text>
+          <rect x="422" y="142" width="7" height="4" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="425" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            11
+          </text>
           <text x="444" y="141" font-size="6" fill="#666666" text-anchor="middle">
-            63.3k
+            2.4k
           </text>
           <rect x="441" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
           <text x="444" y="158" font-size="10" fill="#666666" text-anchor="middle">
-            11
-          </text>
-          <text x="463" y="141" font-size="6" fill="#666666" text-anchor="middle">
-            2.2k
-          </text>
-          <rect x="459" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
-          <text x="463" y="158" font-size="10" fill="#666666" text-anchor="middle">
             12
+          </text>
+          <rect x="459" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="463" y="158" font-size="10" fill="#666666" text-anchor="middle">
+            1
+          </text>
+          <text x="463" y="168" font-size="10" fill="#666666" text-anchor="middle">
+            2027
           </text>
         </g>
         <text x="10" y="186" font-size="12" fill="#959da5">
@@ -224,7 +230,7 @@
           17
         </text>
         <text x="325" y="224" font-size="14" fill="#777777" text-anchor="middle">
-          13k
+          13.3k
         </text>
         <text x="420" y="224" font-size="14" fill="#777777" text-anchor="middle">
           v7.2.0
@@ -236,7 +242,7 @@
           13
         </text>
         <text x="325" y="244" font-size="14" fill="#777777" text-anchor="middle">
-          1.7k
+          1.8k
         </text>
         <text x="420" y="244" font-size="14" fill="#777777" text-anchor="middle">
           v0.3.0
@@ -248,7 +254,7 @@
           10
         </text>
         <text x="325" y="264" font-size="14" fill="#777777" text-anchor="middle">
-          970
+          972
         </text>
         <text x="420" y="264" font-size="14" fill="#777777" text-anchor="middle">
           v1.3.0
