@@ -18,16 +18,16 @@
         <text x="37" y="22" font-size="16" fill="#0366d6">
           Release downloads
         </text>
-        <rect x="5" y="30" width="114" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <rect x="5" y="30" width="104" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
         <text x="15" y="45" font-size="12" fill="#0366D6">
-          16.9m downloads
+          17m downloads
         </text>
-        <rect x="124" y="30" width="89" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
-        <text x="134" y="45" font-size="12" fill="#0366D6">
-          271 releases
+        <rect x="114" y="30" width="89" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <text x="124" y="45" font-size="12" fill="#0366D6">
+          272 releases
         </text>
-        <rect x="218" y="30" width="99" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
-        <text x="228" y="45" font-size="12" fill="#0366D6">
+        <rect x="208" y="30" width="99" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <text x="218" y="45" font-size="12" fill="#0366D6">
           15 repositories
         </text>
         <text x="120" y="74" font-size="14" fill="#0366d6" text-anchor="middle">
@@ -38,7 +38,7 @@
         </text>
         <g data-block="chart-bars">
           <text x="17" y="142" font-size="6" fill="#666666" text-anchor="middle">
-            12.6m
+            12.7m
           </text>
           <rect x="14" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
           <text x="17" y="158" font-size="10" fill="#666666" text-anchor="middle">
@@ -48,7 +48,7 @@
             2026
           </text>
           <text x="36" y="113" font-size="6" fill="#666666" text-anchor="middle">
-            15.2m
+            15.3m
           </text>
           <rect x="33" y="115" width="7" height="31" rx="3" ry="3" fill="#30a14e"/>
           <text x="36" y="158" font-size="10" fill="#666666" text-anchor="middle">
@@ -73,7 +73,7 @@
             6
           </text>
           <text x="111" y="97" font-size="6" fill="#666666" text-anchor="middle">
-            16.6m
+            16.7m
           </text>
           <rect x="107" y="99" width="7" height="47" rx="3" ry="3" fill="#216e39"/>
           <text x="111" y="158" font-size="10" fill="#666666" text-anchor="middle">
@@ -95,18 +95,21 @@
             10
           </text>
           <text x="185" y="94" font-size="6" fill="#666666" text-anchor="middle">
-            16.9m
+            17m
           </text>
           <rect x="182" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
           <text x="185" y="158" font-size="10" fill="#666666" text-anchor="middle">
             11
+          </text>
+          <text x="204" y="94" font-size="6" fill="#666666" text-anchor="middle">
+            17m
           </text>
           <rect x="201" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
           <text x="204" y="158" font-size="10" fill="#666666" text-anchor="middle">
             12
           </text>
           <text x="223" y="94" font-size="6" fill="#666666" text-anchor="middle">
-            16.9m
+            17m
           </text>
           <rect x="219" y="96" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
           <text x="223" y="158" font-size="10" fill="#666666" text-anchor="middle">
@@ -150,7 +153,7 @@
             6
           </text>
           <text x="351" y="129" font-size="6" fill="#666666" text-anchor="middle">
-            672.3k
+            674.1k
           </text>
           <rect x="347" y="131" width="7" height="15" rx="3" ry="3" fill="#40c463"/>
           <text x="351" y="158" font-size="10" fill="#666666" text-anchor="middle">
@@ -163,10 +166,10 @@
           <text x="369" y="158" font-size="10" fill="#666666" text-anchor="middle">
             8
           </text>
-          <text x="388" y="138" font-size="6" fill="#666666" text-anchor="middle">
-            220.2k
+          <text x="388" y="137" font-size="6" fill="#666666" text-anchor="middle">
+            222.7k
           </text>
-          <rect x="385" y="140" width="7" height="6" rx="3" ry="3" fill="#9be9a8"/>
+          <rect x="385" y="139" width="7" height="7" rx="3" ry="3" fill="#9be9a8"/>
           <text x="388" y="158" font-size="10" fill="#666666" text-anchor="middle">
             9
           </text>
@@ -178,20 +181,23 @@
             10
           </text>
           <text x="425" y="140" font-size="6" fill="#666666" text-anchor="middle">
-            64.4k
+            66k
           </text>
           <rect x="422" y="142" width="7" height="4" rx="3" ry="3" fill="#9be9a8"/>
           <text x="425" y="158" font-size="10" fill="#666666" text-anchor="middle">
             11
           </text>
           <text x="444" y="141" font-size="6" fill="#666666" text-anchor="middle">
-            2.4k
+            2.6k
           </text>
           <rect x="441" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
           <text x="444" y="158" font-size="10" fill="#666666" text-anchor="middle">
             12
           </text>
-          <rect x="459" y="144" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
+          <text x="463" y="141" font-size="6" fill="#666666" text-anchor="middle">
+            31
+          </text>
+          <rect x="459" y="143" width="7" height="3" rx="3" ry="3" fill="#9be9a8"/>
           <text x="463" y="158" font-size="10" fill="#666666" text-anchor="middle">
             1
           </text>
@@ -218,7 +224,7 @@
           102
         </text>
         <text x="325" y="204" font-size="14" fill="#777777" text-anchor="middle">
-          16.9m
+          17m
         </text>
         <text x="420" y="204" font-size="14" fill="#777777" text-anchor="middle">
           v1.9.0
@@ -230,7 +236,7 @@
           17
         </text>
         <text x="325" y="224" font-size="14" fill="#777777" text-anchor="middle">
-          13.3k
+          13.5k
         </text>
         <text x="420" y="224" font-size="14" fill="#777777" text-anchor="middle">
           v7.2.0
@@ -239,13 +245,13 @@
           mjun0812/jafix
         </text>
         <text x="245" y="244" font-size="14" fill="#777777" text-anchor="middle">
-          13
+          14
         </text>
         <text x="325" y="244" font-size="14" fill="#777777" text-anchor="middle">
           1.8k
         </text>
         <text x="420" y="244" font-size="14" fill="#777777" text-anchor="middle">
-          v0.3.0
+          v0.4.0
         </text>
         <text x="5" y="264" font-size="14" fill="#777777">
           mjun0812/yobirin
@@ -254,7 +260,7 @@
           10
         </text>
         <text x="325" y="264" font-size="14" fill="#777777" text-anchor="middle">
-          972
+          978
         </text>
         <text x="420" y="264" font-size="14" fill="#777777" text-anchor="middle">
           v1.3.0
